@@ -227,6 +227,10 @@ On a laptop GPU (NVIDIA GeForce RTX 3060, 6 GB), one image takes about 0.8 secon
 }
 ```
 
+## License
+
+The code is released under the [Apache License 2.0](LICENSE). The encoder weights, the datasets and the dataset images in `assets/` keep their own licences, see [NOTICE](NOTICE).
+
 ## Acknowledgements
 
 The explained-variance rule for the PCA rank, the 3 × 3 Gaussian and the top 1% image score follow [SubspaceAD](https://github.com/CLendering/SubspaceAD). The encoder is [DINOv3](https://github.com/facebookresearch/dinov3), loaded with [timm](https://github.com/huggingface/pytorch-image-models). The images in the figures come from MVTec AD and MVTec AD 2 (MVTec Software GmbH, CC BY-NC-SA 4.0) and [VisA](https://github.com/amazon-science/spot-diff) (Amazon, CC BY 4.0), with anomaly maps drawn over them.

@@ -1,3 +1,6 @@
+SpanTrust
+Copyright 2027 Omar Ennayri and Qiang Li
+
 SpanTrust follows three choices of the published recipe of SubspaceAD
 (https://github.com/CLendering/SubspaceAD, Apache License 2.0): the explained
 variance rule for the PCA rank, the 3 x 3 Gaussian and the top 1 % image score.
@@ -6,4 +9,5 @@ No source file of SubspaceAD is included.
 Not included, with their own licences: the DINOv3 ViT-B/16 weights (DINOv3
 License), MVTec AD and MVTec AD 2 (CC BY-NC-SA 4.0), and VisA (CC BY 4.0).
 The images in assets/ show samples of these datasets with anomaly maps drawn
-over them and stay under the licences of the datasets.
+over them. They stay under the licences of the datasets and are not covered by
+the Apache License of the code.
