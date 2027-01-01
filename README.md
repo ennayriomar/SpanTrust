@@ -24,7 +24,7 @@ $$S(q)=\frac{e_c(q)}{\bar e_c}+\frac{e_d(q)}{\bar e_d}$$
 
 The PCA supplies $\bar e_v$ in closed form. The image score averages over five possible defect sizes, with $T_n$ the mean of the $n$ largest token scores:
 
-$$s=\frac15\sum_{n\in\{1,4,16,64,256\}}\log T_n(S)$$
+$$s=\frac15\sum_{n\in\lbrace 1,4,16,64,256\rbrace}\log T_n(S)$$
 
 **Main results (1-shot)**
 
