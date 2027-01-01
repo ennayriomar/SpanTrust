@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spantrust"
+version = "1.0.0"
+description = "SpanTrust: few-shot anomaly localisation by support-normalised two-resolution fusion"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.4", "timm>=1.0.20", "safetensors", "numpy>=2.0", "scipy", "pillow", "pyyaml", "matplotlib"]
+
+[project.optional-dependencies]
+test = ["pytest", "scikit-learn"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", ".", "tests"]
+addopts = "-q --strict-markers"

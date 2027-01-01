@@ -1,0 +1,18 @@
+# The settings of the paper. Arguments of main.py override the first block.
+image_res: 768              # Context view; the Detail view has twice this size and is read in four windows
+k_shot: [1, 2, 4]
+seed: [0, 1, 2]             # support draws; the supports of one draw are nested
+batch_size: 8               # views per forward pass; halved automatically when GPU memory is short
+precision: fp32
+pca_ev: 0.99                # explained variance kept by each PCA
+view: both                  # both (SpanTrust), context or detail (ablation)
+image_score: tail           # tail (mean log of the means of the 1, 4, 16, 64, 256 largest tokens) or top1 (ablation)
+
+backbone: {name: dinov3_vitb16, blocks: [2, 9]}  # first and last block of the average, counted from 0
+map_long_side: 512          # size at which maps are smoothed and pixel metrics are computed
+sigma: 4.0                  # of the 3 x 3 Gaussian
+top_fraction: 0.01          # for image_score top1 and for the threshold of the overlays
+calibration_fraction: 0.2   # of train/good, kept apart from the supports and used for thresholds only
+calibration_images: 40
+coverage: 0.95              # conformal quantile of the normal calibration scores
+pro_limit: {mvtec_ad: 0.30, visa: 0.30, mvtec_ad2: 0.05}  # largest false-positive rate of AU-PRO
